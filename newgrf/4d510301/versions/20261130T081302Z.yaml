@@ -1,0 +1,11 @@
+version: "8b"
+license: "GPL v2"
+upload-date: 2026-11-30T08:13:02Z
+md5sum-partial: "7c60e608"
+classification:
+  "has-high-res": false
+  "has-sound-effects": false
+  "palette": "8bpp"
+  "set": "train"
+filesize: 17467
+availability: "new-games"
