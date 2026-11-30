@@ -1,0 +1,11 @@
+version: "8"
+license: "GPL v2"
+upload-date: 2026-11-30T00:47:20Z
+md5sum-partial: "5162e189"
+classification:
+  "has-high-res": true
+  "has-sound-effects": false
+  "palette": "32bpp"
+  "set": "industry"
+filesize: 32217357
+availability: "new-games"
