@@ -1,0 +1,13 @@
+version: "8"
+license: "GPL v2"
+upload-date: 2026-11-30T00:51:30Z
+md5sum-partial: "c01e956c"
+classification:
+  "has-high-res": false
+  "has-sound-effects": false
+  "palette": "8bpp"
+  "set": "train"
+filesize: 17435
+availability: "new-games"
+
+name: "IME-Balance-2cc"
