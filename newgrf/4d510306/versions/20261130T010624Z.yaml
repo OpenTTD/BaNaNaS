@@ -1,0 +1,11 @@
+version: "8"
+license: "GPL v2"
+upload-date: 2026-11-30T01:06:24Z
+md5sum-partial: "ffca7130"
+classification:
+  "has-high-res": false
+  "has-sound-effects": false
+  "palette": "8bpp"
+  "set": "train"
+filesize: 7610
+availability: "new-games"
