@@ -1,0 +1,11 @@
+version: "8.1"
+license: "GPL v2"
+upload-date: 2026-12-06T13:45:05Z
+md5sum-partial: "ca3bf9ee"
+classification:
+  "has-high-res": false
+  "has-sound-effects": true
+  "palette": "8bpp"
+  "set": "road-vehicle"
+filesize: 15864711
+availability: "new-games"
