@@ -1,0 +1,2 @@
+name: "IME-Axis"
+description: "AXIS 2.3.1 (by EmperorJake, based on FIRS) cloned for the IME game script. Load it instead of AXIS. Everything is AXIS, except: town industries (Grocer's Shop, Brewery, General Store, Hardware Store, Petrol Station, Vehicle Distributor, Power Plant) and the Scrap Yard are never generated; only a game script builds them, on free land at their own distance from their town, one per town, and can close them. The AXIS Recycling Depot and Recycling Plant are off. Needs IME Industries. GPL v2."
