@@ -1,0 +1,14 @@
+name: "W.A.C. XL"
+description: |-
+  World (map with) Australia Centered (WAC)
+  V.4 The overpopulation
+  W.A.C. XL is the larger version of W.A.C. This map has 580 cities/towns.
+
+  ~ Visit website for full list of cities and more information ~
+url: "https://www.tt-forums.net/viewtopic.php?f=60&t=73962"
+regions:
+- "UN-002"
+- "UN-009"
+- "UN-019"
+- "UN-142"
+- "UN-150"
