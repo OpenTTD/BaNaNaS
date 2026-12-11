@@ -1,0 +1,18 @@
+version: "2"
+license: "GPL v2"
+upload-date: 2026-12-11T23:44:48Z
+md5sum-partial: "532e89e2"
+classification:
+  "has-high-res": true
+  "has-sound-effects": false
+  "palette": "32bpp"
+  "set": "signal"
+filesize: 328140
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 0.48.0"
+  "name": "jgrpp"
+
+name: "NorwegianMultiAspectSignals"
+url: "https://github.com/Hafting/norwegian-multi-aspect-signals-grf"

@@ -8,7 +8,7 @@ classification:
   "palette": "8bpp"
   "set": "signal"
 filesize: 20700
-availability: "new-games"
+availability: "savegames-only"
 compatibility:
 - "conditions":
   - ">= 0.48.0"
