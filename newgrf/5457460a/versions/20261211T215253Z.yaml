@@ -1,0 +1,18 @@
+version: "3.4.4"
+license: "CC-BY-SA v3.0"
+upload-date: 2026-12-11T21:52:53Z
+md5sum-partial: "72c8e73b"
+classification:
+  "has-high-res": true
+  "has-sound-effects": true
+  "palette": "8bpp"
+  "set": "road-vehicle"
+filesize: 3400719
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 1.11.0"
+  "name": "vanilla"
+- "conditions":
+  - ">= 0.68.2"
+  "name": "jgrpp"
