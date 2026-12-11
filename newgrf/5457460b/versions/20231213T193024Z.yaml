@@ -3,13 +3,13 @@ license: "CC-BY-SA v3.0"
 upload-date: 2023-12-13T19:30:24Z
 md5sum-partial: "9018ae58"
 classification:
-  set: "economy"
-  palette: "8bpp"
-  has-high-res: true
-  has-sound-effects: false
+  "has-high-res": true
+  "has-sound-effects": false
+  "palette": "8bpp"
+  "set": "economy"
 filesize: 33811
 availability: "savegames-only"
 compatibility:
-- name: "vanilla"
-  conditions:
+- "conditions":
   - ">= 1.11.0"
+  "name": "vanilla"
