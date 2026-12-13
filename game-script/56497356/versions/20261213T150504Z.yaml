@@ -1,0 +1,13 @@
+version: "27"
+license: "GPL v2"
+upload-date: 2026-12-13T15:05:04Z
+md5sum-partial: "63de59db"
+filesize: 24822
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 14.0"
+  "name": "vanilla"
+- "conditions":
+  - ">= 0.68.2"
+  "name": "jgrpp"
