@@ -1,0 +1,17 @@
+version: "209"
+license: "GPL v2"
+upload-date: 2026-12-13T13:37:08Z
+md5sum-partial: "ce71450c"
+filesize: 778885
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 13"
+  "name": "vanilla"
+
+description: |-
+  Quartermaster twists OpenTTD into an RTS where games are won or lost on logistics. Found your HQ, build outposts, claim territory, defend it with supplies, and push back the competition with troops and artillery.
+
+  There are two game modes available to configure at game-start:
+  - revert: unprotected ground becomes neutral. Best suited for single-player.
+  - remain: unprotected ground stays with the owner until contested. Best suited for competitive play.
