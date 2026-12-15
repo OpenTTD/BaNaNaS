@@ -1,0 +1,13 @@
+version: "28"
+license: "GPL v2"
+upload-date: 2026-12-15T19:10:37Z
+md5sum-partial: "f6307612"
+filesize: 24914
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 14.0"
+  "name": "vanilla"
+- "conditions":
+  - ">= 0.68.2"
+  "name": "jgrpp"
