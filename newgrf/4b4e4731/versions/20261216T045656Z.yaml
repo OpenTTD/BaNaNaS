@@ -8,7 +8,7 @@ classification:
   "palette": "8bpp"
   "set": "train"
 filesize: 13666
-availability: "new-games"
+availability: "savegames-only"
 
 description: |-
   Some of the 750 mm narrow gauge locomotives and wagons widely used in
