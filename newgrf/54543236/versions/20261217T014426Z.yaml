@@ -1,0 +1,15 @@
+version: "3.0"
+license: "GPL v3"
+upload-date: 2026-12-17T01:44:26Z
+md5sum-partial: "634b4abe"
+classification:
+  "has-high-res": false
+  "has-sound-effects": false
+  "palette": "8bpp"
+  "set": "industry"
+filesize: 25694
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 14.0"
+  "name": "vanilla"
