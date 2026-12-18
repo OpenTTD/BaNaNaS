@@ -9,11 +9,14 @@ classification:
   "set": "train"
 filesize: 1955457
 availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 25"
+  "name": "vanilla"
+- "conditions":
+  - ">= 25"
+  "name": "jgrpp"
 
 name: "JamesTrains (For Wolfies)"
-description: |-
-  This is an addon set, using existing sprites made by Timberwolf himself, but this version is for Wolfies Train Set. This set massively
-  expands the selection of early BR (1950s), Grouping (1923-1948) and Pre-Grouping (Pre-1923) steam locomotives from
-  1869 to 1954. This should enable the determined rail fan to run any one of the major railways from the period with
-  only locomotives from that railway.
+description: "Do not download"
 url: "https://github.com/SquireJames/james-trains"
