@@ -1,0 +1,12 @@
+name: "AMBA Town Set (Argentina)"
+description: |-
+  This NewGRF adds argentinian buildings to OpenTTD. Enjoy more than 60 tiles based on the cities and towns of Argentina.
+
+  Based mostly on Buenos Aries, but it'll work just fine for most of the country.
+url: "https://github.com/Lorenzolulol/AMBA"
+regions:
+- "AR"
+- "AR-B"
+- "AR-C"
+- "AR-S"
+- "AR-X"

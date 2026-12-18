@@ -1,0 +1,18 @@
+version: "1.0"
+license: "GPL v2"
+upload-date: 2026-12-18T02:49:01Z
+md5sum-partial: "710b22ea"
+classification:
+  "has-high-res": false
+  "has-sound-effects": false
+  "palette": "32bpp"
+  "set": "town"
+filesize: 221703
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 15.0"
+  "name": "vanilla"
+- "conditions":
+  - ">= 0.73"
+  "name": "jgrpp"
