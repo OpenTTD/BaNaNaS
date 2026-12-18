@@ -1,4 +1,4 @@
-version: "5"
+version: "v5"
 license: "CC-BY-NC-SA v3.0"
 upload-date: 2026-12-18T02:48:34Z
 md5sum-partial: "a9f0747c"
@@ -13,3 +13,6 @@ compatibility:
 - "conditions":
   - ">= 1.0.0"
   "name": "vanilla"
+
+name: "chinese town names"
+description: "Rewritten by pda1573 (NML) with added CN-style place names. Original v4 names by Gavin & pda1573; code by Gavin."
