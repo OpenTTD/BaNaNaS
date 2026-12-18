@@ -1,0 +1,18 @@
+version: "0.1Wb"
+license: "GPL v2"
+upload-date: 2026-12-18T11:09:01Z
+md5sum-partial: "b9440d16"
+classification:
+  "has-high-res": false
+  "has-sound-effects": false
+  "palette": "8bpp"
+  "set": "object"
+filesize: 20412
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 25"
+  "name": "vanilla"
+- "conditions":
+  - ">= 25"
+  "name": "jgrpp"
