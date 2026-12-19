@@ -1,0 +1,11 @@
+version: "1"
+license: "GPL v2"
+upload-date: 2026-12-19T18:20:50Z
+md5sum-partial: "8e4ecaa7"
+classification:
+  "has-high-res": true
+  "has-sound-effects": false
+  "palette": "8bpp"
+  "set": "town"
+filesize: 37179571
+availability: "new-games"
