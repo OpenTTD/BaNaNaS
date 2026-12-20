@@ -1,0 +1,11 @@
+name: "DB Set XL for Axis Industry"
+description: |-
+  This is a little "patch" for the newGRF "DB Set XL".
+
+  Now the "DB Set XL" works properly with the newGRF "Axis eXtreme Industry".
+
+  Every freight class which was incompatible is now transportable with the DB freight wagons.
+
+
+  *at the current status, no complete playtest was done, but the first tests were successful
+url: "https://github.com/Hauckules/OpenttD-DB-Set-XL-for-Axis-Industry.git"
