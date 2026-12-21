@@ -1,0 +1,15 @@
+version: "0.5.3"
+license: "CC-BY v3.0"
+upload-date: 2026-12-21T20:37:22Z
+md5sum-partial: "8fa60f60"
+classification:
+  "has-high-res": false
+  "has-sound-effects": false
+  "palette": "8bpp"
+  "set": "train"
+filesize: 345956
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 15.0"
+  "name": "vanilla"
