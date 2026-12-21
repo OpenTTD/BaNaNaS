@@ -1,0 +1,18 @@
+version: "4"
+license: "GPL v2"
+upload-date: 2026-12-21T00:32:38Z
+md5sum-partial: "196330f1"
+classification:
+  "has-high-res": false
+  "has-sound-effects": false
+  "palette": "8bpp"
+  "set": "train"
+filesize: 13803
+availability: "new-games"
+
+description: |-
+  750 mm narrow gauge locomotives and wagons used in Kljukovina.
+
+  Use with SETS: Narrow gauge (or any track set providing NAAN, 7AAN or NGRL). Also compatible with Iron Horse, for example.
+
+  If no compatible track is found, the set will then function on standard gauge track.
