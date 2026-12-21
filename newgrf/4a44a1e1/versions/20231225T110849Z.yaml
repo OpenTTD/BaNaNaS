@@ -3,23 +3,23 @@ license: "GPL v2"
 upload-date: 2023-12-25T11:08:49Z
 md5sum-partial: "d29e7b20"
 classification:
-  set: "train"
-  palette: "8bpp"
-  has-high-res: false
-  has-sound-effects: false
+  "has-high-res": false
+  "has-sound-effects": false
+  "palette": "8bpp"
+  "set": "train"
 filesize: 711590
 availability: "savegames-only"
 dependencies:
-- content-type: "newgrf"
-  unique-id: "44503000"
-  md5sum-partial: "0bf5a485"
-- content-type: "newgrf"
-  unique-id: "535a0d00"
-  md5sum-partial: "21ac703c"
+- "content-type": "newgrf"
+  "md5sum-partial": "0bf5a485"
+  "unique-id": "44503000"
+- "content-type": "newgrf"
+  "md5sum-partial": "21ac703c"
+  "unique-id": "535a0d00"
 compatibility:
-- name: "vanilla"
-  conditions:
+- "conditions":
   - ">= 13.1"
-- name: "jgrpp"
-  conditions:
+  "name": "vanilla"
+- "conditions":
   - ">= 0.53.0"
+  "name": "jgrpp"

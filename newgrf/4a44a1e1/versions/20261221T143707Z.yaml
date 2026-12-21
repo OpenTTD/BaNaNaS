@@ -1,0 +1,18 @@
+version: "1.1.0"
+license: "GPL v2"
+upload-date: 2026-12-21T14:37:07Z
+md5sum-partial: "af83bc84"
+classification:
+  "has-high-res": false
+  "has-sound-effects": false
+  "palette": "8bpp"
+  "set": "train"
+filesize: 1007190
+availability: "new-games"
+
+description: |-
+  JP+ Engines & Wagons: Part of the JP+ series, focused on Japanese locomotives, passenger coaches and freight wagons from JGR, JNR, JR and various private operators.
+
+  It is highly recommended to load alongside other JP+ sets, such as Tracks, MU, Private, and Shinkansen.
+
+  No longer requires JapanSet3: Trains to work!
