@@ -13,3 +13,11 @@ compatibility:
 - "conditions":
   - ">= 15.0"
   "name": "vanilla"
+
+description: |-
+  Changelo 0.5.3
+
+  - New parameters: Colour scheme - IRL / 2CC
+  - New Badges: Power, Era, Cargotype, Company
+  - New cargo wagons
+  - Use FRAX cargo compatibility (maybe)
