@@ -1,0 +1,15 @@
+version: "v1.2"
+license: "CC-BY-SA v3.0"
+upload-date: 2026-12-22T14:00:55Z
+md5sum-partial: "86b68e3d"
+classification:
+  "climate": "sub-arctic"
+  "shape": "square"
+  "size": "huge"
+  "terrain-type": "flat"
+filesize: 1825871
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 1.6"
+  "name": "vanilla"
