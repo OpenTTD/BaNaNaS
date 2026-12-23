@@ -1,0 +1,15 @@
+version: "1.0"
+license: "CC-BY v3.0"
+upload-date: 2026-12-23T15:26:07Z
+md5sum-partial: "b04dd44f"
+classification:
+  "climate": "temperate"
+  "shape": "square"
+  "size": "huge"
+  "terrain-type": "hilly"
+filesize: 8978099
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 16.0"
+  "name": "vanilla"

@@ -1,0 +1,13 @@
+name: "Germany - Bavaria XXL"
+description: |-
+  Explore Bavaria, Germany, on a massive real-world map featuring the Alps, Franconia, the Bavarian Forest and surrounding regions.
+
+  - Map size: 4096 x 4096
+  - Climate: Temperate
+  - Thousands of real cities, villages and hamlets
+  - Real-world terrain, rivers, lakes and canals
+  - Approximately 410 x 410 km
+
+  Terrain and settlements have been adapted for enjoyable gameplay.
+regions:
+- "DE"
