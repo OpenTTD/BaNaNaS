@@ -3,7 +3,7 @@ license: "GPL v2"
 upload-date: 2026-12-22T23:22:35Z
 md5sum-partial: "686b757f"
 filesize: 144153018
-availability: "new-games"
+availability: "savegames-only"
 compatibility:
 - "conditions":
   - ">= 14.0"
