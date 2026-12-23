@@ -3,12 +3,12 @@ license: "GPL v2"
 upload-date: 2024-09-10T18:32:48Z
 md5sum-partial: "1a2d119e"
 classification:
-  set: "object"
-  palette: "32bpp"
-  has-high-res: false
-  has-sound-effects: false
+  "has-high-res": false
+  "has-sound-effects": false
+  "palette": "32bpp"
+  "set": "object"
 filesize: 11274040
-availability: "new-games"
+availability: "savegames-only"
 
 name: "Fridaemon's Objects"
 description: "This set brings supermarkets, modular hypermarkets, warehouses, beach objects, skyscrappers, underground entrances, different types of buildings, vehicles as objects, bus terminals, bus depots and more to the game."

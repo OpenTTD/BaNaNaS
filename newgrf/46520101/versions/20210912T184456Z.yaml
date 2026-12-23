@@ -3,10 +3,10 @@ license: "GPL v2"
 upload-date: 2021-09-12T18:44:56Z
 md5sum-partial: "a82eece8"
 classification:
-  set: "object"
-  palette: "32bpp"
-  has-high-res: false
-  has-sound-effects: false
+  "has-high-res": false
+  "has-sound-effects": false
+  "palette": "32bpp"
+  "set": "object"
 filesize: 6789285
 availability: "savegames-only"
 

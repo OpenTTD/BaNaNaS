@@ -1,0 +1,15 @@
+version: "8"
+license: "GPL v2"
+upload-date: 2026-12-23T18:16:47Z
+md5sum-partial: "64508d30"
+classification:
+  "has-high-res": false
+  "has-sound-effects": false
+  "palette": "32bpp"
+  "set": "object"
+filesize: 15637597
+availability: "new-games"
+
+name: "Fridaemon's Objects"
+description: "This set brings supermarkets, modular hypermarkets, warehouses, beach objects, skyscrappers, underground entrances, different types of buildings, vehicles as objects, bus terminals, bus depots and more to the game."
+url: "https://www.tt-forums.net/viewtopic.php?f=26&t=87596"
