@@ -1,0 +1,10 @@
+version: "1.0.2"
+license: "GPL v3"
+upload-date: 2026-12-23T22:34:51Z
+md5sum-partial: "4e68fa41"
+filesize: 1323729
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 15"
+  "name": "vanilla"
