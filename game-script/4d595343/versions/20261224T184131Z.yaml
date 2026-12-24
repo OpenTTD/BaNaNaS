@@ -1,0 +1,10 @@
+version: "1"
+license: "CC-BY v3.0"
+upload-date: 2026-12-24T18:41:31Z
+md5sum-partial: "5e1aeaf6"
+filesize: 8194
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 0.72.2"
+  "name": "jgrpp"
