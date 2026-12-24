@@ -1,0 +1,19 @@
+version: "1"
+license: "CC-BY v3.0"
+upload-date: 2026-12-24T23:43:13Z
+md5sum-partial: "7ac8e37e"
+classification:
+  "climate": "sub-tropical"
+  "shape": "square"
+  "size": "normal"
+  "terrain-type": "hilly"
+filesize: 79295
+availability: "new-games"
+dependencies:
+- "content-type": "game-script"
+  "md5sum-partial": "5e1aeaf6"
+  "unique-id": "4d595343"
+compatibility:
+- "conditions":
+  - ">= 0.72.2"
+  "name": "jgrpp"
