@@ -15,5 +15,5 @@ dependencies:
   "unique-id": "4d595343"
 compatibility:
 - "conditions":
-  - ">= 0.72.2"
+  - ">= 0.74.0"
   "name": "jgrpp"
