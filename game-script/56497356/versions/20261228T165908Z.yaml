@@ -1,0 +1,13 @@
+version: "33"
+license: "GPL v2"
+upload-date: 2026-12-28T16:59:08Z
+md5sum-partial: "db733ec6"
+filesize: 32018
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 14.0"
+  "name": "vanilla"
+- "conditions":
+  - ">= 0.68.2"
+  "name": "jgrpp"
