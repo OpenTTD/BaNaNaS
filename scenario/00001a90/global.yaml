@@ -1,6 +1,4 @@
-name: "Duisburg [double post]"
+name: "[Double post - please delete]"
 description: "2048 x 2048 scenario of Duisburg, the heart of the Germany heavy industry on the Rhine river, with plenty of industries placed at the correct positions, super-high resolution at about 25 meters per tile [double post due to API error]"
 url: "https://www.tt-forums.net/viewtopic.php?p=1280054#p1280054"
-regions:
-- "DE"
-- "UN-155"
+regions: []
