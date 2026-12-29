@@ -1,0 +1,13 @@
+version: "35"
+license: "GPL v2"
+upload-date: 2026-12-29T22:25:18Z
+md5sum-partial: "49e625f7"
+filesize: 32134
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 14.0"
+  "name": "vanilla"
+- "conditions":
+  - ">= 0.68.2"
+  "name": "jgrpp"
