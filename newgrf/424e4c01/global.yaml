@@ -1,0 +1,12 @@
+name: "Benelux Add-on for GETS"
+description: |-
+  Dutch, Belgian and Luxembourg trains from 1910 until today, in the style and scale of GETS (German Extrazoom Trainset).
+
+  43 variants of 31 trains in 32bpp and 4x zoom, from the NS 3700 steam engine to the ICNG. Steam engines have moving rods.
+
+  Best used together with GETS, which provides coaches and wagons. Purchase and running costs follow the cost settings of GETS.
+
+  Tested with OpenTTD 16.0 and GETS 0.6.
+
+  Source code: https://github.com/Kl0t3/GETS-Benelux
+url: "https://github.com/Kl0t3/GETS-Benelux"
