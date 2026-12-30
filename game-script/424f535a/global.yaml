@@ -1,0 +1,6 @@
+name: "Boom or bust"
+description: |-
+  A boomtown or bust recreation of the idea, no code copied tho made by claude, this Script makes all towns decrease or increase in population based on cargo delivered, in Boomtown or bust, only passenger and mail is being counted, in this recreation,other cargos are also counted, including custom GRFs tho might be buggy.
+
+  this recreation also includes other features
+url: "https://github.com/Xhatis/Boom-or-bust"
