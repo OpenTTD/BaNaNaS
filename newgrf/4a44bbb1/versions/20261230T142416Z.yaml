@@ -1,0 +1,23 @@
+version: "1.1.0"
+license: "GPL v2"
+upload-date: 2026-12-30T14:24:16Z
+md5sum-partial: "07a818aa"
+classification:
+  "has-high-res": false
+  "has-sound-effects": false
+  "palette": "8bpp"
+  "set": "ship"
+filesize: 1570169
+availability: "new-games"
+
+description: |-
+  SHARK ate SQUID ate FISH
+
+  A fork of Squid Ate FISH.
+
+  Features:
+  84 ships, with more to come in the future!
+  1830-2008 year range
+  Includes multi-hold parameter for JGRPP, standard mode remains compatible with vanilla.
+
+  Credits: Squid Ate FISH by andythenorth. Designed by Emperor Jake, Graphics by andythenorth, andrew350, Coxx, DanMack, WurlitzerOrgan, Emperor Jake and others.
