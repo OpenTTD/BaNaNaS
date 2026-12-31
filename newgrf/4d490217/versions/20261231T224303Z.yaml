@@ -1,0 +1,11 @@
+version: "1.2.0"
+license: "CC-BY v3.0"
+upload-date: 2026-12-31T22:43:03Z
+md5sum-partial: "feaccfb6"
+classification:
+  "has-high-res": true
+  "has-sound-effects": false
+  "palette": "32bpp"
+  "set": "train"
+filesize: 39049862
+availability: "new-games"
