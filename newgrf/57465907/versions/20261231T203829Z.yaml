@@ -1,0 +1,15 @@
+version: "1.0.0"
+license: "CC-BY-SA v3.0"
+upload-date: 2026-12-31T20:38:29Z
+md5sum-partial: "15f4e6b0"
+classification:
+  "has-high-res": true
+  "has-sound-effects": false
+  "palette": "8bpp"
+  "set": "train"
+filesize: 181221988
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 0.72.0"
+  "name": "jgrpp"
