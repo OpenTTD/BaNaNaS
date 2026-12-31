@@ -1,0 +1,9 @@
+name: "Hungarian City Names"
+description: |-
+  All 3155 real Hungarian settlement names, from Budapest to Jászfelsőszentgyörgy.
+  If the map has more towns than real names, names in the style of OpenTTD's built-in Hungarian generator fill in (e.g. "Kis-Tiszaföldvár").
+  Select "Hungarian (all settlements)" under Town names when starting a new game.
+
+  Made by HyperioN.
+  Settlement names: Hungarian Post postal code list via hu-postal-codes (MIT). Generator parts from OpenTTD (GPL v2).
+url: "https://github.com/HyperioN-cmd/OpenTTD-Hungarian-City-Naames"
