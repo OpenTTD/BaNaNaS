@@ -1,0 +1,16 @@
+version: "1.3.0"
+license: "CC-BY-SA v3.0"
+upload-date: 2026-12-31T22:55:36Z
+md5sum-partial: "0f304084"
+classification:
+  "has-high-res": true
+  "has-sound-effects": true
+  "palette": "32bpp"
+  "set": "train"
+filesize: 142688403
+availability: "new-games"
+
+description: |-
+  Set motorových zeleznicnich jednotek ve 32bpp s extrazoomem. Obsahuje zvuky. Vice informaci na TT-foru nebo nasem FB (OTTD-Czech realistic replacement). Autori: CZTR Team
+
+  Set of Czech DMUs in 32 bpp + extrazoom. Sounds include. More info in TT-forum in URL or our FB page (OTTD-Czech realistic replacement). By CZTR Team
