@@ -1,0 +1,28 @@
+version: "1.0"
+license: "GPL v2"
+upload-date: 2027-01-01T22:17:29Z
+md5sum-partial: "8419e4ed"
+classification:
+  "has-high-res": true
+  "has-sound-effects": true
+  "palette": "32bpp"
+  "set": "train"
+filesize: 39573655
+availability: "new-games"
+compatibility:
+- "conditions":
+  - ">= 13.0"
+  "name": "vanilla"
+
+description: |-
+  Dutch, Belgian and Luxembourg trains from 1910 until today, in the style and scale of GETS (German Extrazoom Trainset).
+
+  77 variants of 48 trains in 32bpp and 4x zoom, from the NS 3700 steam engine to the CFL 2450.
+
+  Best used together with GETS, which provides coaches and wagons.
+
+  Updating a running game: send VIRM, ICM, Mat '64, SNG, ICNG, AM08 and CFL 2300 to a depot first.
+
+  Tested with OpenTTD 16.0 and GETS 0.6 and 0.7.
+
+  Source code: https://github.com/Kl0t3/GETS-Benelux
