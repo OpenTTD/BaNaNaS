@@ -13,3 +13,10 @@ dependencies:
 - "content-type": "newgrf"
   "md5sum-partial": "d3fae623"
   "unique-id": "57465918"
+compatibility:
+- "conditions":
+  - "< 0.1"
+  "name": "vanilla"
+- "conditions":
+  - "< 0.1.0"
+  "name": "jgrpp"
