@@ -11,8 +11,11 @@ filesize: 11040539
 availability: "new-games"
 compatibility:
 - "conditions":
-  - ">= 14.0"
+  - "< 0.1"
   "name": "vanilla"
+- "conditions":
+  - "< 0.1.0"
+  "name": "jgrpp"
 
 name: "Wolfie's Extension Train Set"
 description: |-
